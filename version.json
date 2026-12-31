@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.1.1",
+    "build":  5,
+    "minBuild":  0,
+    "date":  "2026-12-31",
+    "notes":  "New wording for the WhatsApp location request",
+    "apk":  {
+                "file":  "GoldenAvedoum_5.apk",
+                "size":  25507040,
+                "sha256":  "0a049a009c74a09928ba0f37e737134d3f5b765727cc2df5f74c659febadb733"
+            },
+    "apk64":  {
+                  "file":  "GoldenAvedoum_5.apk",
+                  "size":  25507040,
+                  "sha256":  "0a049a009c74a09928ba0f37e737134d3f5b765727cc2df5f74c659febadb733"
+              },
+    "apk32":  {
+                  "file":  "GoldenAvedoum_5.apk",
+                  "size":  25507040,
+                  "sha256":  "0a049a009c74a09928ba0f37e737134d3f5b765727cc2df5f74c659febadb733"
+              }
+}
